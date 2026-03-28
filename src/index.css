@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --color-surface: #6EC6FF;
+  --color-sunlight: #1E90FF;
+  --color-twilight: #0B3D91;
+  --color-midnight: #020412;
+  --color-abyss: #000000;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
