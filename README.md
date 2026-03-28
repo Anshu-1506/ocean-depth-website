@@ -2,7 +2,7 @@
 
 An immersive, cinematic storytelling website that simulates a deep-sea dive from the ocean surface to the mysterious Hadal Zone.
 
-🔗 **Live Demo:** ocean-depth-website.vercel.app
+🔗 **Live Demo:** https://ocean-depth-website.vercel.app/
 
 ---
 
@@ -106,7 +106,7 @@ npm run build
 ## 🌐 Deployment
 
 Deployed on Vercel:
-ocean-depth-website.vercel.app
+https://ocean-depth-website.vercel.app/
 
 ---
 
